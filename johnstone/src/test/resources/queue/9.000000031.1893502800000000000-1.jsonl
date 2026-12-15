@@ -1,0 +1,5 @@
+{"r":1893502800000,"pt":1893502800000,"img":true,"mc":{"id":"9.000000031","marketDefinition":{"status":"OPEN","inPlay":false,"betDelay":0,"marketTime":"2030-01-01T18:00:00.000Z","bettingType":"ODDS","numberOfWinners":1,"bspMarket":false,"priceLadderDefinition":{"type":"CLASSIC"},"runners":[{"status":"ACTIVE","sortPriority":1,"id":101},{"status":"ACTIVE","sortPriority":2,"id":102},{"status":"ACTIVE","sortPriority":3,"id":58805}]},"rc":[{"id":101,"atb":[[2,40],[1.99,100]],"atl":[[2.02,50]]}]}}
+{"r":1893502860000,"pt":1893502860000,"img":false,"mc":{"id":"9.000000031","rc":[{"id":101,"atb":[[2,10]],"trd":[[2,60]],"ltp":2}]}}
+{"r":1893502920000,"pt":1893502920000,"img":false,"mc":{"id":"9.000000031","rc":[{"id":101,"atb":[[2,0]],"trd":[[2,90]],"ltp":2}]}}
+{"r":1893502980000,"pt":1893502980000,"img":false,"mc":{"id":"9.000000031","rc":[{"id":101,"atb":[[2,12]],"trd":[[2,140]],"ltp":2}]}}
+{"r":1893503040000,"pt":1893503040000,"img":false,"mc":{"id":"9.000000031","rc":[{"id":101,"atl":[[2.02,51]]}]}}

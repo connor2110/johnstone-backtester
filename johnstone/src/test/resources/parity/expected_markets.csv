@@ -1,0 +1,3 @@
+strategy,market_id,kickoff_utc,settled_utc,outcome,winner,bets,staked,worst,best,gross,commission,net
+fixed-bets,9.000000001,2030-03-02T15:00:00.000Z,2030-03-02T17:03:15.000Z,SETTLED,900101,5,1521.45,-1471.4500,4.0500,4.0500,0.08,3.9700
+fixed-bets,9.000000002,2030-03-03T15:00:00.000Z,2030-03-03T17:03:30.000Z,UNSETTLED,,1,5.00,-5.0000,52.6000,,,

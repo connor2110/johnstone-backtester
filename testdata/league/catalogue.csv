@@ -1,0 +1,17 @@
+market_id,kickoff_utc,competition,event_name,home_id,home_name,away_id,away_name,draw_id
+9.000000101,2030-03-08T12:30:00.000Z,Northern Example League,Corrie Wanderers v Inverkell,900111,Corrie Wanderers,900112,Inverkell,900113
+9.000000102,2030-03-08T15:00:00.000Z,Northern Example League,Ballinrae Town v Strathbeg City,900121,Ballinrae Town,900122,Strathbeg City,900123
+9.000000103,2030-03-08T15:00:00.000Z,Northern Example League,Dunmore Star v Kelvin Rovers,900131,Dunmore Star,900132,Kelvin Rovers,900133
+9.000000104,2030-03-08T17:45:00.000Z,Northern Example League,Carrick Bay v Ardgowan Thistle,900141,Carrick Bay,900142,Ardgowan Thistle,900143
+9.000000105,2030-03-09T12:30:00.000Z,Northern Example League,Kinross Vale v Muirfield Harps,900151,Kinross Vale,900152,Muirfield Harps,900153
+9.000000106,2030-03-09T15:15:00.000Z,Northern Example League,Firth Athletic v Glenmore United,900161,Firth Athletic,900162,Glenmore United,900163
+9.000000107,2030-03-09T15:00:00.000Z,Northern Example League,Strathbeg City v Ballinrae Town,900171,Strathbeg City,900172,Ballinrae Town,900173
+9.000000108,2030-03-09T17:45:00.000Z,Northern Example League,Kelvin Rovers v Carrick Bay,900181,Kelvin Rovers,900182,Carrick Bay,900183
+9.000000109,2030-03-10T12:30:00.000Z,Northern Example League,Muirfield Harps v Ballinrae Town,900191,Muirfield Harps,900192,Ballinrae Town,900193
+9.000000110,2030-03-10T15:00:00.000Z,Northern Example League,Glenmore United v Kinross Vale,900201,Glenmore United,900202,Kinross Vale,900203
+9.000000111,2030-03-10T15:00:00.000Z,Northern Example League,Ardgowan Thistle v Benmore Park,900211,Ardgowan Thistle,900212,Benmore Park,900213
+9.000000112,2030-03-10T17:45:00.000Z,Northern Example League,Inverkell v Kelvin Rovers,900221,Inverkell,900222,Kelvin Rovers,900223
+9.000000113,2030-03-11T12:30:00.000Z,Northern Example League,Lochend Albion v Glenmore United,900231,Lochend Albion,900232,Glenmore United,900233
+9.000000114,2030-03-11T15:00:00.000Z,Northern Example League,Portlethen Rovers v Ardgowan Thistle,900241,Portlethen Rovers,900242,Ardgowan Thistle,900243
+9.000000115,2030-03-11T15:00:00.000Z,Northern Example League,Ballinrae Town v Benmore Park,900251,Ballinrae Town,900252,Benmore Park,900253
+9.000000116,2030-03-11T17:45:00.000Z,Northern Example League,Strathbeg City v Eastwell Academicals,900261,Strathbeg City,900262,Eastwell Academicals,900263

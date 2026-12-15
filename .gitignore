@@ -1,0 +1,7 @@
+.gradle/
+build/
+out/
+.jqwik-database
+__pycache__/
+.idea/
+*.iml
